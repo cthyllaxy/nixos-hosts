@@ -14,8 +14,9 @@
     hardware.system76.enableAll = true;
 
     environment.systemPackages = with pkgs; [
-      wowup-cf
       system76-firmware
+      wowup-cf
+      xivlauncher
     ];
 
     # custom modules
