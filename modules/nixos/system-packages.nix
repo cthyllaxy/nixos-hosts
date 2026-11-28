@@ -30,7 +30,6 @@
       evince
       gnome-disk-utility
       # google-chrome
-      gscan2pdf
       pwvucontrol
       signal-desktop
       simple-scan
